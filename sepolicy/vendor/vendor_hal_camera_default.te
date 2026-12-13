@@ -12,6 +12,7 @@ hal_client_domain(vendor_hal_camera_default, vendor_hal_perf)
 allow vendor_hal_camera_default {
     gpu_device
     tee_device
+    dmabuf_system_heap_device
     vendor_dmabuf_system_heap_device
     vendor_dmabuf_user_contig_heap_device
     vendor_dmabuf_display_heap_device
@@ -51,3 +52,7 @@ binder_call(hal_camera_default, vendor_hal_camera_default)
 # Persistent camera data.
 allow vendor_hal_camera_default vendor_data_file:dir create_dir_perms;
 allow vendor_hal_camera_default vendor_data_file:file create_file_perms;
+
+# Access to GPU / kgsl sysfs for offline post-processing nodes
+allow vendor_hal_camera_default vendor_sysfs_kgsl:dir r_dir_perms;
+allow vendor_hal_camera_default vendor_sysfs_kgsl:file rw_file_perms;
