@@ -15,3 +15,21 @@ allow hal_camera_default {
 
 allow hal_camera_default vendor_sysfs_kgsl:dir r_dir_perms;
 allow hal_camera_default vendor_sysfs_kgsl:file rw_file_perms;
+
+
+# Host vendor.noth.hardware.camera-service in hal_camera_default (exempt in sm8750 domain.te for CDSP/XDSP)
+hal_server_domain(hal_camera_default, vendor_hal_noth_camera)
+hal_client_domain(hal_camera_default, vendor_hal_dspmanager)
+binder_call(hal_camera_default, hal_camera_default)
+r_dir_file(hal_camera_default, vendor_sysfs_camera)
+get_prop(hal_camera_default, aac_drc_prop)
+get_prop(hal_camera_default, vendor_soc_id_prop)
+allow hal_camera_default fwk_camera_service:service_manager find;
+allow hal_camera_default hidl_token_hwservice:hwservice_manager find;
+allow hal_camera_default hal_graphics_mapper_hwservice:hwservice_manager find;
+allow hal_camera_default hal_graphics_allocator_hwservice:hwservice_manager find;
+allow hal_camera_default hal_graphics_allocator_default:binder call;
+allow hal_camera_default hal_graphics_allocator_default:fd use;
+allow hal_camera_default hal_graphics_allocator_default_tmpfs:file rw_file_perms;
+allow hal_camera_default vendor_data_file:dir create_dir_perms;
+allow hal_camera_default vendor_data_file:file create_file_perms;

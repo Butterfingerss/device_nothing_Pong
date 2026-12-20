@@ -1,0 +1,10 @@
+# Adreno Vulkan / VideoTransformer (libvideotxr.so -> vulkan.adreno.so -> libgsl.so)
+allow mediacodec vendor_sysfs_kgsl:dir r_dir_perms;
+allow mediacodec vendor_sysfs_kgsl:file rw_file_perms;
+r_dir_file(mediacodec, vendor_sysfs_graphics)
+
+# libqcodec2_utils.so AIDL IDisplayConfig lookup
+allow mediacodec vendor_hal_vnddisplayconfig_service:service_manager find;
+
+# imgtxr filter (vEQimgTxrF) reads zygote_config_prop
+get_prop(mediacodec, zygote_config_prop)

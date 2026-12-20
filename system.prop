@@ -1,7 +1,2 @@
 # Camera
-ro.camera.default_app_social_media_parity_enabled=true
-ro.camera.notify_nfc=1
-ro.camerax.extensions.enabled=true
 log.tag.CHIUSECASE=ERROR
-vendor.camera.aux.packagelist=org.lineageos.aperture,com.instagram.android,com.snapchat.android,org.codeaurora.snapcam,com.nothing.camera,com.nothing.ois.cal,com.tools.cit,com.tools.runin
-persist.vendor.camera.privapp.list=org.codeaurora.snapcam,com.nothing.camera

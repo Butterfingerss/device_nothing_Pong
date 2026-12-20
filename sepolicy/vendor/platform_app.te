@@ -6,3 +6,7 @@ hal_client_domain(platform_app_36, vendor_hal_noth_camera)
 hal_client_domain(platform_app, vendor_hal_perf)
 hal_client_domain(platform_app_36, vendor_hal_perf)
 
+# Allow Nothing Camera (PreviewThread) to access /vendor/dsp and CDSP ioctl/read
+allow { platform_app platform_app_36 } adsprpcd_file:dir { getattr search };
+dontaudit { platform_app platform_app_36 } adsprpcd_file:file { open read };
+allow { platform_app platform_app_36 } vendor_qdsp_device:chr_file { ioctl read };
