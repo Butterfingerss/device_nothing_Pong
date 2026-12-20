@@ -1,0 +1,7 @@
+# Unconditional RIL/IMS/telephony IPC on user and userdebug builds
+binder_call(vendor_ims_service, radio)
+binder_call(radio, vendor_ims_service)
+binder_call(vendor_ims_service, vendor_qtelephony)
+binder_call(vendor_qtelephony, vendor_ims_service)
+binder_call(vendor_ims_service, rild)
+binder_call(rild, vendor_ims_service)

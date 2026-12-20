@@ -1,0 +1,4 @@
+# Allow qcrilNrd to register AIDL Uim/Lpa services and communicate with radio/qtelephony
+allow rild vendor_hal_telephony_service2:service_manager add;
+allow rild vendor_hal_telephony_service2:service_manager find;
+get_prop(rild, vendor_pd_locater_dbg_prop)

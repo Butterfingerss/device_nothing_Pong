@@ -71,6 +71,14 @@
          phone object irrespective of this config -->
     <bool name="config_switch_phone_on_voice_reg_state_change">false</bool>
 
+    <!-- Disable IWLAN handover checks when IWLAN service is absent -->
+    <bool name="config_enable_iwlan_handover_policy">false</bool>
+    <bool name="config_enhanced_iwlan_handover_check">false</bool>
+
+    <!-- Enable 5G NR SA/NSA capabilities on Pong -->
+    <bool name="config_telephony5gNonStandalone">true</bool>
+    <bool name="config_telephony5gStandalone">true</bool>
+
     <!-- If this is true, the screen will come on when you unplug usb/power/whatever. -->
     <bool name="config_unplugTurnsOnScreen">true</bool>
 
@@ -320,17 +328,17 @@
     <string name="config_persistentDataPackageName">com.google.android.gms</string>
 
     <!-- Telephony qualified networks service package name to bind to by default. -->
-    <string name="config_qualified_networks_service_package">vendor.qti.iwlan</string>
+    <string name="config_qualified_networks_service_package"></string>
 
     <!-- Telephony satellite service package name to bind to by default. -->
-    <string name="config_satellite_service_package">vendor.qti.data.ntnsatapp</string>
+    <string name="config_satellite_service_package"></string>
 
     <!-- IWLAN data service package name to bind to by default. If none is specified in an overlay, an
          empty string is passed in -->
-    <string name="config_wlan_data_service_package">vendor.qti.iwlan</string>
+    <string name="config_wlan_data_service_package"></string>
 
     <!-- IWLAN network service package name to bind to by default. If none is specified in an overlay, an
          empty string is passed in -->
-    <string name="config_wlan_network_service_package">vendor.qti.iwlan</string>
+    <string name="config_wlan_network_service_package"></string>
 
 </resources>

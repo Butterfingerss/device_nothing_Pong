@@ -3,3 +3,6 @@ user=system seinfo=platform isPrivApp=true name=co.aospa.glyph domain=glyph_app 
 
 # Device Extras
 user=system seinfo=platform isPrivApp=true name=org.neoteric.device.DeviceExtras domain=device_extras type=system_app_data_file levelFrom=all
+
+# QTI Telephony
+user=_app seinfo=platform isPrivApp=true name=com.qualcomm.qcrilmsgtunnel domain=vendor_qtelephony type=app_data_file levelFrom=all

@@ -6,6 +6,7 @@ ro.qc.sdk.audio.fluencetype=none
 sys.brightness.disable_gamma_conversion=true
 
 # Bluetooth
+bluetooth.a2dp.source.lhdcv5_priority.config=-1
 bluetooth.leaudio.dual_bidirection_swb.supported=true
 bluetooth.profile.pbap.sim.enabled=true
 bluetooth.profile.sap.server.enabled=true
@@ -69,7 +70,7 @@ ro.build.nothing.feature.diff.device.Pong=0x24100003044002001aa4144ac04803d18420
 
 # Radio
 ril.subscription.types=NV,RUIM
-ro.telephony.default_network=26,26
+ro.telephony.default_network=33,33
 ro.telephony.sim_slots.count=2
 telephony.active_modems.max_count=2
 

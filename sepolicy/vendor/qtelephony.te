@@ -1,0 +1,12 @@
+# Allow QTI telephony apps (ims, QtiTelephony, qcrilmsgtunnel) to reach AIDL IMS/DC/RIL/RTP/CNE services
+hal_client_domain(vendor_qtelephony, vendor_hal_imsfactory)
+hal_client_domain(vendor_qtelephony, vendor_hal_dcservice_qti)
+hal_client_domain(vendor_qtelephony, vendor_hal_imsrtphal)
+hal_client_domain(vendor_qtelephony, vendor_hal_datafactory_qti)
+
+binder_call(vendor_qtelephony, rild)
+binder_call(rild, vendor_qtelephony)
+binder_call(vendor_qtelephony, vendor_cnd)
+binder_call(vendor_cnd, vendor_qtelephony)
+binder_call(vendor_qtelephony, vendor_hal_imsrtp)
+binder_call(vendor_hal_imsrtp, vendor_qtelephony)
