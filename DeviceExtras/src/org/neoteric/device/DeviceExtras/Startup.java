@@ -46,7 +46,7 @@ public class Startup extends BroadcastReceiver {
             return;
         }
         if (enabled) {
-            FileUtils.writeValue(file, "1");
+            FileUtils.writeValue(file, "3");
         }
     }
 
