@@ -83,3 +83,4 @@ genfscon sysfs /devices/virtual/input/input12/wakeup   u:object_r:sysfs_wakeup:s
 genfscon sysfs /devices/virtual/input/input13/wakeup   u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/input/input14/wakeup   u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/input/input15/wakeup   u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/virtual/devcoredump u:object_r:vendor_sysfs_devcd:s0
