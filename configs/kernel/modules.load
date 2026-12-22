@@ -312,7 +312,6 @@ qcom_cpuss_sleep_stats_v4.ko
 qcom_fdcvs.ko
 qcom_logbuf_boot_log.ko
 qcom_lpm_monitor.ko
-qcom_pd_mapper.ko
 qcom-pmic-ecid.ko
 qcom_scmi_vendor.ko
 qcom-spmi-adc5-gen3.ko

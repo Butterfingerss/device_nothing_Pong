@@ -320,7 +320,6 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class
 # Logging
  SPAMMY_LOG_TAGS := \
     Diag_Lib \
-    KernelSU \
     SDM \
     AGM \
     AHAL \
@@ -330,6 +329,11 @@ $(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class
 ifneq ($(TARGET_BUILD_VARIANT),eng)
 PRODUCT_VENDOR_PROPERTIES += \
     $(foreach tag,$(SPAMMY_LOG_TAGS),log.tag.$(tag)=S)
+endif
+
+ifneq ($(TARGET_BUILD_VARIANT),user)
+PRODUCT_VENDOR_PROPERTIES += \
+    persist.vendor.ssr.enable_ramdumps=1
 endif
 
 # Media
