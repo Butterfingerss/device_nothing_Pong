@@ -6,6 +6,7 @@ ro.qc.sdk.audio.fluencetype=none
 sys.brightness.disable_gamma_conversion=true
 
 # Bluetooth
+bluetooth.a2dp.source.lhdcv3_priority.config=-1
 bluetooth.a2dp.source.lhdcv5_priority.config=-1
 bluetooth.leaudio.dual_bidirection_swb.supported=true
 bluetooth.profile.pbap.sim.enabled=true
